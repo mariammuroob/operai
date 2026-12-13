@@ -1,0 +1,3 @@
+group,mode,cache_mode,model,run_date,runs,excluded_infrastructure_failures,task_success_rate,llm_calls,input_tokens,output_tokens,total_tokens,avg_latency_ms,erp_tool_calls,cache_hit_rate,policy_violations
+llm_dependent,baseline,cold,openai/gpt-oss-120b,2026-12-12,30,22,0.75,20,28020,3675,31695,19445.83075,12,0.0,0
+llm_dependent,optimised,cold,openai/gpt-oss-120b,2026-12-12,30,24,1.0,15,15681,1693,17374,14955.7365,12,0.0,0
